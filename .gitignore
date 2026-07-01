@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.env
+.venv/
+venv/
+claude-overlay-cache.json
